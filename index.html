@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Flowersda — premium blue lily flowers and bouquets.">
+  <title>Flowersda | Blue Lily</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#" aria-label="Flowersda home">FLOWERSDA<span>.</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#shop">Shop</a>
+      <a href="#story">Our story</a>
+      <a href="#delivery">Delivery</a>
+    </nav>
+    <button class="cart-button" type="button" aria-label="Open cart">
+      Cart <span id="cart-count">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">NEW SEASON · TRENDING</p>
+        <h1>Meet the<br><em>Blue Lily.</em></h1>
+        <p class="subtitle">Rare, elegant and impossible to ignore. Fresh Blue Lilies, styled for the moments that deserve something extraordinary.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#shop">Shop Blue Lily</a>
+          <a class="text-link" href="#story">Discover the flower <span>→</span></a>
+        </div>
+      </div>
+
+      <div class="hero-art" role="img" aria-label="Elegant blue lily bouquet illustration">
+        <div class="glow"></div>
+        <div class="lily lily-left">
+          <span class="petal p1"></span><span class="petal p2"></span><span class="petal p3"></span><span class="petal p4"></span><span class="petal p5"></span>
+          <span class="center"></span>
+        </div>
+        <div class="lily lily-main">
+          <span class="petal p1"></span><span class="petal p2"></span><span class="petal p3"></span><span class="petal p4"></span><span class="petal p5"></span>
+          <span class="center"></span>
+        </div>
+        <div class="lily lily-right">
+          <span class="petal p1"></span><span class="petal p2"></span><span class="petal p3"></span><span class="petal p4"></span><span class="petal p5"></span>
+          <span class="center"></span>
+        </div>
+        <span class="stem stem-left"></span><span class="stem stem-main"></span><span class="stem stem-right"></span>
+        <div class="vase"></div>
+        <p class="art-label">FRESHLY ARRANGED</p>
+      </div>
+    </section>
+
+    <section class="shop" id="shop">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE COLLECTION</p>
+          <h2>Blue Lily favorites</h2>
+        </div>
+        <p>Thoughtfully arranged and delivered fresh.</p>
+      </div>
+
+      <div class="products">
+        <article class="product-card">
+          <div class="product-image blue-bouquet">
+            <span class="tag">BESTSELLER</span>
+            <div class="mini-bouquet"><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="product-info">
+            <div><h3>Royal Blue Bouquet</h3><p>12 stems · wrapped</p></div>
+            <strong>$89</strong>
+          </div>
+          <button class="add-button" type="button" data-name="Royal Blue Bouquet">Add to cart</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image soft-bouquet">
+            <span class="tag">NEW</span>
+            <div class="mini-bouquet pale"><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="product-info">
+            <div><h3>Ocean Dream</h3><p>Blue lilies · white roses</p></div>
+            <strong>$112</strong>
+          </div>
+          <button class="add-button" type="button" data-name="Ocean Dream">Add to cart</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image single-bouquet">
+            <div class="mini-bouquet tall"><i></i><i></i><i></i></div>
+          </div>
+          <div class="product-info">
+            <div><h3>Midnight Lily</h3><p>Premium single stem</p></div>
+            <strong>$28</strong>
+          </div>
+          <button class="add-button" type="button" data-name="Midnight Lily">Add to cart</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="story" id="story">
+      <p class="eyebrow">THE FLOWERSDA PROMISE</p>
+      <h2>Flowers for<br><em>unforgettable moments.</em></h2>
+    </section>
+
+    <section class="delivery" id="delivery">
+      <strong>Free local delivery</strong>
+      <span>For orders over $75</span>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#">FLOWERSDA<span>.</span></a><p>© 2026 Flowersda</p></footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Added to cart</div>
+  <script src="script.js"></script>
+</body>
+</html>
